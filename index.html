@@ -1,0 +1,767 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>YourDesigns® — Graphic Designer & Visual Storyteller</title>
+  <meta name="description" content="YourDesigns — Modern graphic design portfolio specializing in brand identity, packaging, typography, poster art, and 3D visual direction." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Syne:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="is-loading">
+  <!-- Noise & Scroll Progress -->
+  <div class="noise-overlay" aria-hidden="true"></div>
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- Custom Magnetic Cursor -->
+  <div class="cursor-dot" id="cursorDot" aria-hidden="true"></div>
+  <div class="cursor-ring" id="cursorRing" aria-hidden="true">
+    <span class="cursor-label" id="cursorLabel"></span>
+  </div>
+
+  <!-- Preloader Curtain -->
+  <div class="preloader" id="preloader" aria-hidden="true">
+    <div class="preloader-inner">
+      <div class="preloader-brand">
+        <span class="brand-mark">✦</span>
+        <span>YourDesigns<sup>®</sup></span>
+      </div>
+      <div class="preloader-bottom">
+        <span class="preloader-status">LOADING VISUAL ARCHIVE</span>
+        <span class="preloader-percent" id="preloaderPercent">00%</span>
+      </div>
+      <div class="preloader-bar">
+        <div class="preloader-bar-fill" id="preloaderBarFill"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Floating Glass Navbar -->
+  <header class="navbar" id="navbar">
+    <a href="#hero" class="nav-logo magnetic" data-cursor="HOME">
+      <span class="logo-dot"></span>
+      <span class="logo-text">YourDesigns<sup>®</sup></span>
+    </a>
+
+    <nav class="nav-links" aria-label="Primary Navigation">
+      <a href="#work" class="nav-link magnetic">Work <span class="nav-count">12</span></a>
+      <a href="#services" class="nav-link magnetic">Services</a>
+      <a href="#about" class="nav-link magnetic">About</a>
+      <a href="#process" class="nav-link magnetic">Process</a>
+      <a href="#contact" class="nav-link nav-cta magnetic" data-cursor="HIRE">Let's Talk ↗</a>
+    </nav>
+
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle Menu" aria-expanded="false">
+      <span></span>
+      <span></span>
+    </button>
+  </header>
+
+  <!-- Mobile Fullscreen Drawer -->
+  <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
+    <div class="mobile-drawer-links">
+      <a href="#work" class="mobile-link"><span>01</span> Work (12)</a>
+      <a href="#services" class="mobile-link"><span>02</span> Services</a>
+      <a href="#about" class="mobile-link"><span>03</span> About</a>
+      <a href="#process" class="mobile-link"><span>04</span> Process</a>
+      <a href="#contact" class="mobile-link accent"><span>05</span> Let's Talk ↗</a>
+    </div>
+    <div class="mobile-drawer-footer">
+      <p>YourDesigns® Studio — Graphics &amp; Art Direction</p>
+    </div>
+  </div>
+
+  <main>
+    <!-- HERO SECTION -->
+    <section class="hero" id="hero">
+      <div class="hero-glow hero-glow-1" id="heroGlow1" aria-hidden="true"></div>
+      <div class="hero-glow hero-glow-2" id="heroGlow2" aria-hidden="true"></div>
+      <div class="hero-grid-bg" aria-hidden="true"></div>
+
+      <div class="container hero-container">
+        <div class="hero-top-meta reveal-up">
+          <div class="availability-pill">
+            <span class="pulse-dot"></span>
+            <span>AVAILABLE FOR FREELANCE &amp; BRAND COMMISSIONS</span>
+          </div>
+          <span class="mono-tag">PORTFOLIO // ED. 2026</span>
+        </div>
+
+        <div class="hero-main">
+          <div class="hero-headline-wrap">
+            <h1 class="hero-title">
+              <span class="line-mask"><span class="line-inner">CRAFTING</span></span>
+              <span class="line-mask"><span class="line-inner accent-outline">ICONIC <em class="serif-italic">VISUAL</em></span></span>
+              <span class="line-mask"><span class="line-inner">IDENTITIES<span class="accent-dot">.</span></span></span>
+            </h1>
+
+            <p class="hero-subtitle reveal-up">
+              <strong>YourDesigns</strong> is a multidisciplinary graphic design studio &amp; creative practice turning bold ideas into unforgettable brand systems, packaging, posters, and 3D visuals.
+            </p>
+
+            <div class="hero-actions reveal-up">
+              <a href="#work" class="btn btn-primary magnetic" data-cursor="EXPLORE">
+                <span>Explore Selected Work</span>
+                <span class="btn-arrow">↓</span>
+              </a>
+              <a href="#contact" class="btn btn-ghost magnetic">
+                <span>Start a Project</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Hero Featured Visual Slot -->
+          <div class="hero-visual-card reveal-scale" data-tilt>
+            <div class="image-slot ratio-4-5" data-slot="images/hero-image.webp">
+              <img src="images/hero-image.webp" alt="YourDesigns Featured Visual Showcase" loading="eager" />
+              <div class="slot-placeholder">
+                <span class="slot-badge">SLOT 01 • HERO SHOWCASE</span>
+                <span class="slot-icon">✦</span>
+                <code class="slot-path">images/hero-image.webp</code>
+                <span class="slot-hint">Recommended: 1200×1500px</span>
+              </div>
+            </div>
+            <div class="hero-visual-caption">
+              <span>FEATURED REEL // 2026</span>
+              <span>BRANDING • 3D • PRINT</span>
+            </div>
+
+            <!-- Rotating Badge -->
+            <div class="scroll-badge" aria-hidden="true">
+              <svg viewBox="0 0 120 120" class="spin-slow">
+                <defs>
+                  <path id="badgeCircle" d="M 60, 60 m -44, 0 a 44,44 0 1,1 88,0 a 44,44 0 1,1 -88,0" />
+                </defs>
+                <text>
+                  <textPath href="#badgeCircle" startOffset="0%">
+                    YOURDESIGNS • GRAPHIC STUDIO • SCROLL TO EXPLORE •
+                  </textPath>
+                </text>
+              </svg>
+              <span class="scroll-badge-center">↓</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Hero Stats Strip -->
+        <div class="hero-stats reveal-up">
+          <div class="stat-item">
+            <span class="stat-num" data-count="48">0</span><span class="stat-plus">+</span>
+            <span class="stat-label">Brands Crafted</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-num" data-count="120">0</span><span class="stat-plus">+</span>
+            <span class="stat-label">Design Projects</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-num" data-count="14">0</span><span class="stat-plus"></span>
+            <span class="stat-label">Design Features</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-num" data-count="99">0</span><span class="stat-plus">%</span>
+            <span class="stat-label">Client Satisfaction</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- KINETIC DUAL MARQUEE -->
+    <section class="marquee-section" aria-label="Design Disciplines">
+      <div class="marquee-track">
+        <div class="marquee-content">
+          <span>BRAND IDENTITY</span><span class="m-star">✦</span>
+          <span>PACKAGING DESIGN</span><span class="m-star">✦</span>
+          <span>POSTER ART</span><span class="m-star">✦</span>
+          <span>TYPOGRAPHY</span><span class="m-star">✦</span>
+          <span>3D ART DIRECTION</span><span class="m-star">✦</span>
+          <span>EDITORIAL LAYOUT</span><span class="m-star">✦</span>
+          <span>BRAND IDENTITY</span><span class="m-star">✦</span>
+          <span>PACKAGING DESIGN</span><span class="m-star">✦</span>
+          <span>POSTER ART</span><span class="m-star">✦</span>
+          <span>TYPOGRAPHY</span><span class="m-star">✦</span>
+          <span>3D ART DIRECTION</span><span class="m-star">✦</span>
+          <span>EDITORIAL LAYOUT</span><span class="m-star">✦</span>
+        </div>
+      </div>
+      <div class="marquee-track reverse">
+        <div class="marquee-content">
+          <span>ADOBE ILLUSTRATOR</span><span class="m-star">◈</span>
+          <span>PHOTOSHOP</span><span class="m-star">◈</span>
+          <span>BLENDER 3D</span><span class="m-star">◈</span>
+          <span>FIGMA</span><span class="m-star">◈</span>
+          <span>INDESIGN</span><span class="m-star">◈</span>
+          <span>AFTER EFFECTS</span><span class="m-star">◈</span>
+          <span>ADOBE ILLUSTRATOR</span><span class="m-star">◈</span>
+          <span>PHOTOSHOP</span><span class="m-star">◈</span>
+          <span>BLENDER 3D</span><span class="m-star">◈</span>
+          <span>FIGMA</span><span class="m-star">◈</span>
+          <span>INDESIGN</span><span class="m-star">◈</span>
+          <span>AFTER EFFECTS</span><span class="m-star">◈</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- SELECTED WORK / PROJECTS ARCHIVE -->
+    <section class="work-section section-pad" id="work">
+      <div class="container">
+        <div class="section-header reveal-up">
+          <div>
+            <span class="section-kicker">01 // SELECTED ARCHIVE</span>
+            <h2 class="section-title">Featured <span class="accent-text">Projects</span></h2>
+          </div>
+          <p class="section-desc">
+            A curated collection of 12 visual identities, packaging systems, editorial spreads, and experimental poster series. Click any project to inspect details.
+          </p>
+        </div>
+
+        <!-- Category Filter Tabs -->
+        <div class="filter-bar reveal-up" role="tablist" aria-label="Filter projects by category">
+          <button class="filter-btn active magnetic" data-filter="all" role="tab" aria-selected="true">All Work <span>12</span></button>
+          <button class="filter-btn magnetic" data-filter="branding" role="tab" aria-selected="false">Branding <span>04</span></button>
+          <button class="filter-btn magnetic" data-filter="packaging" role="tab" aria-selected="false">Packaging <span>03</span></button>
+          <button class="filter-btn magnetic" data-filter="posters" role="tab" aria-selected="false">Posters &amp; Print <span>03</span></button>
+          <button class="filter-btn magnetic" data-filter="3d" role="tab" aria-selected="false">3D &amp; Digital <span>02</span></button>
+        </div>
+
+        <!-- 12 Project Cards Grid -->
+        <div class="projects-grid" id="projectsGrid">
+          <!-- Project 01 -->
+          <article class="project-card featured-wide reveal-up" data-category="branding" data-project="1" data-tilt data-cursor="VIEW">
+            <div class="project-media image-slot ratio-16-10">
+              <img src="images/project-01.webp" alt="KINETIX Energy Brand Identity" loading="lazy" />
+              <div class="slot-placeholder">
+                <span class="slot-badge">PROJECT 01</span>
+                <span class="slot-icon">◈</span>
+                <code class="slot-path">images/project-01.jpg</code>
+                <span class="slot-hint">KINETIX™ Energy — Branding</span>
+              </div>
+              <div class="project-hover-pill">View Case Study ↗</div>
+            </div>
+            <div class="project-info">
+              <div class="project-meta">
+                <span class="project-num">01</span>
+                <span class="project-cat">Brand Identity • Packaging</span>
+                <span class="project-year">2026</span>
+              </div>
+              <h3 class="project-title">KINETIX™ Performance Drink</h3>
+              <p class="project-excerpt">High-voltage visual identity, custom wordmark, and metallic can packaging system.</p>
+            </div>
+          </article>
+
+          <!-- Project 02 -->
+          <article class="project-card reveal-up" data-category="posters" data-project="2" data-tilt data-cursor="VIEW">
+            <div class="project-media image-slot ratio-4-5">
+              <img src="images/project-02.webp" alt="SOLARIS Music Festival Posters" loading="lazy" />
+              <div class="slot-placeholder">
+                <span class="slot-badge">PROJECT 02</span>
+                <span class="slot-icon">◈</span>
+                <code class="slot-path">images/project-02.jpg</code>
+                <span class="slot-hint">SOLARIS Festival — Posters</span>
+              </div>
+              <div class="project-hover-pill">View Case Study ↗</div>
+            </div>
+            <div class="project-info">
+              <div class="project-meta">
+                <span class="project-num">02</span>
+                <span class="project-cat">Poster Series • Typography</span>
+                <span class="project-year">2026</span>
+              </div>
+              <h3 class="project-title">SOLARIS Sound Festival</h3>
+              <p class="project-excerpt">Swiss-grid kinetic poster series &amp; stage visual direction.</p>
+            </div>
+          </article>
+
+          <!-- Project 03 -->
+          <article class="project-card reveal-up" data-category="branding" data-project="3" data-tilt data-cursor="VIEW">
+            <div class="project-media image-slot ratio-4-5">
+              <img src="images/project-03.webp" alt="APEX Streetwear Drop Brand Identity" loading="lazy" />
+              <div class="slot-placeholder">
+                <span class="slot-badge">PROJECT 03</span>
+                <span class="slot-icon">◈</span>
+                <code class="slot-path">images/project-03.webp</code>
+                <span class="slot-hint">APEX Streetwear — Branding</span>
+              </div>
+              <div class="project-hover-pill">View Case Study ↗</div>
+            </div>
+            <div class="project-info">
+              <div class="project-meta">
+                <span class="project-num">03</span>
+                <span class="project-cat">Apparel • Brand Identity</span>
+                <span class="project-year">2025</span>
+              </div>
+              <h3 class="project-title">APEX // Streetwear Drop</h3>
+              <p class="project-excerpt">Capsule collection graphics, woven tags, packaging &amp; lookbook.</p>
+            </div>
+          </article>
+
+          <!-- Project 04 -->
+          <article class="project-card reveal-up" data-category="posters" data-project="4" data-tilt data-cursor="VIEW">
+            <div class="project-media image-slot ratio-4-3">
+              <img src="images/project-04.webp" alt="MONO Type Foundry Specimen" loading="lazy" />
+              <div class="slot-placeholder">
+                <span class="slot-badge">PROJECT 04</span>
+                <span class="slot-icon">◈</span>
+                <code class="slot-path">images/project-04.jpg</code>
+                <span class="slot-hint">MONO // Type Specimen — Print</span>
+              </div>
+              <div class="project-hover-pill">View Case Study ↗</div>
+            </div>
+            <div class="project-info">
+              <div class="project-meta">
+                <span class="project-num">04</span>
+                <span class="project-cat">Editorial • Type Design</span>
+                <span class="project-year">2025</span>
+              </div>
+              <h3 class="project-title">MONO // Type Foundry</h3>
+              <p class="project-excerpt">Brutalist type specimen book and digital glyph showcase.</p>
+            </div>
+          </article>
+
+          <!-- Project 05 -->
+          <article class="project-card reveal-up" data-category="packaging" data-project="5" data-tilt data-cursor="VIEW">
+            <div class="project-media image-slot ratio-4-3">
+              <img src="images/project-05.webp" alt="VELOURA Botanicals Luxury Packaging" loading="lazy" />
+              <div class="slot-placeholder">
+                <span class="slot-badge">PROJECT 05</span>
+                <span class="slot-icon">◈</span>
+                <code class="slot-path">images/project-05.webp</code>
+                <span class="slot-hint">VELOURA Botanicals — Packaging</span>
+              </div>
+              <div class="project-hover-pill">View Case Study ↗</div>
+            </div>
+            <div class="project-info">
+              <div class="project-meta">
+                <span class="project-num">05</span>
+                <span class="project-cat">Luxury Packaging</span>
+                <span class="project-year">2026</span>
+              </div>
+              <h3 class="project-title">VELOURA Botanicals</h3>
+              <p class="project-excerpt">Tactile embossed boxes and minimalist botanical serum labeling.</p>
+            </div>
+          </article>
+
+          <!-- Project 06 -->
+          <article class="project-card reveal-up" data-category="3d" data-project="6" data-tilt data-cursor="VIEW">
+            <div class="project-media image-slot ratio-4-3">
+              <img src="images/project-06.webp" alt="AURA Audio 3D Key Visuals" loading="lazy" />
+              <div class="slot-placeholder">
+                <span class="slot-badge">PROJECT 06</span>
+                <span class="slot-icon">◈</span>
+                <code class="slot-path">images/project-06.jpg</code>
+                <span class="slot-hint">AURA Audio — 3D Visuals</span>
+              </div>
+              <div class="project-hover-pill">View Case Study ↗</div>
+            </div>
+            <div class="project-info">
+              <div class="project-meta">
+                <span class="project-num">06</span>
+                <span class="project-cat">3D Art Direction</span>
+                <span class="project-year">2026</span>
+              </div>
+              <h3 class="project-title">AURA Spatial Audio</h3>
+              <p class="project-excerpt">Photorealistic 3D product renders and launch campaign visuals.</p>
+            </div>
+          </article>
+
+          <!-- Project 07 -->
+          <article class="project-card reveal-up" data-category="packaging" data-project="7" data-tilt data-cursor="VIEW">
+            <div class="project-media image-slot ratio-4-5">
+              <img src="images/project-07.webp" alt="NOCTURNE Vinyl Cover Art" loading="lazy" />
+              <div class="slot-placeholder">
+                <span class="slot-badge">PROJECT 07</span>
+                <span class="slot-icon">◈</span>
+                <code class="slot-path">images/project-07.jpg</code>
+                <span class="slot-hint">NOCTURNE Vinyl — Packaging</span>
+              </div>
+              <div class="project-hover-pill">View Case Study ↗</div>
+            </div>
+            <div class="project-info">
+              <div class="project-meta">
+                <span class="project-num">07</span>
+                <span class="project-cat">Album Art • Packaging</span>
+                <span class="project-year">2025</span>
+              </div>
+              <h3 class="project-title">NOCTURNE Gatefold LP</h3>
+              <p class="project-excerpt">Limited-edition holographic vinyl sleeve and liner notes.</p>
+            </div>
+          </article>
+
+          <!-- Project 08 -->
+          <article class="project-card reveal-up" data-category="packaging" data-project="8" data-tilt data-cursor="VIEW">
+            <div class="project-media image-slot ratio-4-5">
+              <img src="images/project-08.webp" alt="VERDANT Roasters Coffee Bags" loading="lazy" />
+              <div class="slot-placeholder">
+                <span class="slot-badge">PROJECT 08</span>
+                <span class="slot-icon">◈</span>
+                <code class="slot-path">images/project-08.jpg</code>
+                <span class="slot-hint">VERDANT Coffee — Packaging</span>
+              </div>
+              <div class="project-hover-pill">View Case Study ↗</div>
+            </div>
+            <div class="project-info">
+              <div class="project-meta">
+                <span class="project-num">08</span>
+                <span class="project-cat">Packaging • Illustration</span>
+                <span class="project-year">2025</span>
+              </div>
+              <h3 class="project-title">VERDANT Coffee Roasters</h3>
+              <p class="project-excerpt">Custom botanical illustrations and color-coded roast pouches.</p>
+            </div>
+          </article>
+
+          <!-- Project 09 -->
+          <article class="project-card reveal-up" data-category="3d" data-project="9" data-tilt data-cursor="VIEW">
+            <div class="project-media image-slot ratio-4-5">
+              <img src="images/project-09.webp" alt="CYBERIA Tech Expo Identity" loading="lazy" />
+              <div class="slot-placeholder">
+                <span class="slot-badge">PROJECT 09</span>
+                <span class="slot-icon">◈</span>
+                <code class="slot-path">images/project-09.jpg</code>
+                <span class="slot-hint">CYBERIA Expo — 3D &amp; Digital</span>
+              </div>
+              <div class="project-hover-pill">View Case Study ↗</div>
+            </div>
+            <div class="project-info">
+              <div class="project-meta">
+                <span class="project-num">09</span>
+                <span class="project-cat">3D • Event Identity</span>
+                <span class="project-year">2026</span>
+              </div>
+              <h3 class="project-title">CYBERIA Design Expo</h3>
+              <p class="project-excerpt">Chrome 3D sculptures, passes, and digital social campaign.</p>
+            </div>
+          </article>
+
+          <!-- Project 10 -->
+          <article class="project-card featured-wide reveal-up" data-category="branding" data-project="10" data-tilt data-cursor="VIEW">
+            <div class="project-media image-slot ratio-16-10">
+              <img src="images/project-10.webp" alt="ORBITAL Fintech Rebrand" loading="lazy" />
+              <div class="slot-placeholder">
+                <span class="slot-badge">PROJECT 10</span>
+                <span class="slot-icon">◈</span>
+                <code class="slot-path">images/project-10.jpg</code>
+                <span class="slot-hint">ORBITAL Fintech — Branding</span>
+              </div>
+              <div class="project-hover-pill">View Case Study ↗</div>
+            </div>
+            <div class="project-info">
+              <div class="project-meta">
+                <span class="project-num">10</span>
+                <span class="project-cat">Brand System • Social Kit</span>
+                <span class="project-year">2026</span>
+              </div>
+              <h3 class="project-title">ORBITAL Global Fintech</h3>
+              <p class="project-excerpt">Complete visual rebrand, geometric logo mark, and card design.</p>
+            </div>
+          </article>
+
+          <!-- Project 11 -->
+          <article class="project-card reveal-up" data-category="branding" data-project="11" data-tilt data-cursor="VIEW">
+            <div class="project-media image-slot ratio-4-3">
+              <img src="images/project-11.webp" alt="PRISM Creative Collective Brand Identity" loading="lazy" />
+              <div class="slot-placeholder">
+                <span class="slot-badge">PROJECT 11</span>
+                <span class="slot-icon">◈</span>
+                <code class="slot-path">images/project-11.webp</code>
+                <span class="slot-hint">PRISM Collective — Branding</span>
+              </div>
+              <div class="project-hover-pill">View Case Study ↗</div>
+            </div>
+            <div class="project-info">
+              <div class="project-meta">
+                <span class="project-num">11</span>
+                <span class="project-cat">Identity • Stationery</span>
+                <span class="project-year">2026</span>
+              </div>
+              <h3 class="project-title">PRISM // Creative Collective</h3>
+              <p class="project-excerpt">Spectrum prism emblem, brand book, stationery, and tote merch.</p>
+            </div>
+          </article>
+
+          <!-- Project 12 -->
+          <article class="project-card reveal-up" data-category="posters" data-project="12" data-tilt data-cursor="VIEW">
+            <div class="project-media image-slot ratio-4-3">
+              <img src="images/project-12.webp" alt="KAIROS Architecture Magazine" loading="lazy" />
+              <div class="slot-placeholder">
+                <span class="slot-badge">PROJECT 12</span>
+                <span class="slot-icon">◈</span>
+                <code class="slot-path">images/project-12.webp</code>
+                <span class="slot-hint">KAIROS Magazine — Editorial</span>
+              </div>
+              <div class="project-hover-pill">View Case Study ↗</div>
+            </div>
+            <div class="project-info">
+              <div class="project-meta">
+                <span class="project-num">12</span>
+                <span class="project-cat">Editorial • Print</span>
+                <span class="project-year">2025</span>
+              </div>
+              <h3 class="project-title">KAIROS // Architecture Issue</h3>
+              <p class="project-excerpt">Brutalist editorial grid system, spreads, and publication design.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVICES / CAPABILITIES -->
+    <section class="services-section section-pad" id="services">
+      <div class="container">
+        <div class="section-header reveal-up">
+          <div>
+            <span class="section-kicker">02 // CAPABILITIES</span>
+            <h2 class="section-title">What <span class="accent-text">YourDesigns</span> Does</h2>
+          </div>
+          <p class="section-desc">
+            From raw concept sketches to print-ready files and 3D renders, every pixel is crafted with strategic precision.
+          </p>
+        </div>
+
+        <div class="services-list">
+          <div class="service-row reveal-up">
+            <span class="service-num">01</span>
+            <div class="service-main">
+              <h3>Brand Identity &amp; Logo Systems</h3>
+              <p>Custom logomarks, typography hierarchies, color palettes, and comprehensive brand guidelines.</p>
+            </div>
+            <div class="service-tags">
+              <span>Logo Suite</span>
+              <span>Brand Book</span>
+              <span>Visual Strategy</span>
+            </div>
+          </div>
+
+          <div class="service-row reveal-up">
+            <span class="service-num">02</span>
+            <div class="service-main">
+              <h3>Packaging &amp; Print Design</h3>
+              <p>Retail-ready dielines, tactile finishes, beverage cans, cosmetic boxes, and editorial layouts.</p>
+            </div>
+            <div class="service-tags">
+              <span>Dielines</span>
+              <span>3D Mockups</span>
+              <span>Print Prep</span>
+            </div>
+          </div>
+
+          <div class="service-row reveal-up">
+            <span class="service-num">03</span>
+            <div class="service-main">
+              <h3>Poster Art &amp; Typography</h3>
+              <p>High-impact event posters, album covers, custom lettering, and Swiss-style grid compositions.</p>
+            </div>
+            <div class="service-tags">
+              <span>Key Visuals</span>
+              <span>Custom Type</span>
+              <span>Merch Graphics</span>
+            </div>
+          </div>
+
+          <div class="service-row reveal-up">
+            <span class="service-num">04</span>
+            <div class="service-main">
+              <h3>Social Media &amp; 3D Visuals</h3>
+              <p>Scroll-stopping campaign kits, launch carousels, and stylized 3D product renders.</p>
+            </div>
+            <div class="service-tags">
+              <span>Blender 3D</span>
+              <span>Campaign Kits</span>
+              <span>Thumbnails</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT / DESIGNER SECTION -->
+    <section class="about-section section-pad" id="about">
+      <div class="container about-grid">
+        <div class="about-image-wrap reveal-scale" data-tilt>
+          <div class="image-slot ratio-4-5">
+            <img src="images/designer-portrait.webp" alt="Founder &amp; Lead Graphic Designer at YourDesigns" loading="lazy" />
+            <div class="slot-placeholder">
+              <span class="slot-badge">SLOT 14 • DESIGNER PORTRAIT</span>
+              <span class="slot-icon">☺</span>
+              <code class="slot-path">images/designer-portrait.webp</code>
+              <span class="slot-hint">Your photo or studio avatar</span>
+            </div>
+          </div>
+          <div class="about-floating-tag">
+            <span>✦</span> BASED IN PAKISTAN — WORKING WORLDWIDE
+          </div>
+        </div>
+
+        <div class="about-content reveal-up">
+          <span class="section-kicker">03 // BEHIND YOURDESIGNS</span>
+          <h2 class="section-title">Design that <span class="accent-text">commands</span> attention.</h2>
+          <p class="about-lead">
+            I'm a graphic designer obsessed with bold typography, clean visual hierarchy, and memorable brand storytelling. Through <strong>YourDesigns</strong>, I help startups, creators, and global brands stand out in noisy feeds and crowded shelves.
+          </p>
+          <p class="about-body">
+            Whether it's a minimalist luxury package or an electric streetwear drop, every project starts with deep research and ends with pixel-perfect execution ready for print and digital launch.
+          </p>
+
+          <div class="tools-grid">
+            <div class="tool-chip">Illustrator</div>
+            <div class="tool-chip">Photoshop</div>
+            <div class="tool-chip">Figma</div>
+            <div class="tool-chip">InDesign</div>
+            <div class="tool-chip">Blender 3D</div>
+            <div class="tool-chip">After Effects</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROCESS TIMELINE -->
+    <section class="process-section section-pad" id="process">
+      <div class="container">
+        <div class="section-header reveal-up">
+          <div>
+            <span class="section-kicker">04 // WORKFLOW</span>
+            <h2 class="section-title">How We <span class="accent-text">Create</span></h2>
+          </div>
+        </div>
+
+        <div class="process-grid">
+          <div class="process-card reveal-up">
+            <span class="process-step">01</span>
+            <h3>Discover</h3>
+            <p>Understanding your audience, competitors, and visual positioning before opening any canvas.</p>
+          </div>
+          <div class="process-card reveal-up">
+            <span class="process-step">02</span>
+            <h3>Concept</h3>
+            <p>Moodboards, rapid sketching, and exploring 2–3 distinct creative directions.</p>
+          </div>
+          <div class="process-card reveal-up">
+            <span class="process-step">03</span>
+            <h3>Craft</h3>
+            <p>Refining vectors, typography, colors, and realistic 3D/print mockups to perfection.</p>
+          </div>
+          <div class="process-card reveal-up">
+            <span class="process-step">04</span>
+            <h3>Deliver</h3>
+            <p>Organized source files, print-ready PDFs, and social assets ready to launch.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT / CTA SECTION -->
+    <section class="contact-section section-pad" id="contact">
+      <div class="container">
+        <div class="contact-box reveal-up">
+          <div class="contact-left">
+            <span class="section-kicker">05 // LET'S COLLABORATE</span>
+            <h2 class="contact-title">Have a bold project in mind?</h2>
+            <p class="contact-sub">
+              Drop a message for brand identities, packaging, posters, or full creative direction.
+            </p>
+
+            <div class="email-copy-row">
+              <button class="copy-email-btn magnetic" id="copyEmailBtn" data-email="hello@yourdesigns.studio" data-cursor="COPY">
+                <span class="email-text">hello@yourdesigns.studio</span>
+                <span class="copy-badge" id="copyBadge">COPY EMAIL</span>
+              </button>
+            </div>
+
+            <div class="social-links">
+              <a href="#" class="social-pill magnetic" target="_blank" rel="noopener">Behance ↗</a>
+              <a href="#" class="social-pill magnetic" target="_blank" rel="noopener">Dribbble ↗</a>
+              <a href="#" class="social-pill magnetic" target="_blank" rel="noopener">Instagram ↗</a>
+              <a href="#" class="social-pill magnetic" target="_blank" rel="noopener">LinkedIn ↗</a>
+            </div>
+          </div>
+
+          <form class="contact-form" id="contactForm">
+            <div class="form-group">
+              <label for="clientName">Your Name</label>
+              <input type="text" id="clientName" name="name" placeholder="e.g. Ali Raza" required />
+            </div>
+            <div class="form-group">
+              <label for="clientEmail">Email Address</label>
+              <input type="email" id="clientEmail" name="email" placeholder="you@company.com" required />
+            </div>
+            <div class="form-group">
+              <label for="projectType">Project Scope</label>
+              <select id="projectType" name="scope">
+                <option value="Brand Identity">Brand Identity &amp; Logo</option>
+                <option value="Packaging">Packaging Design</option>
+                <option value="Posters & Print">Posters &amp; Editorial</option>
+                <option value="3D & Social">3D Visuals &amp; Social Kit</option>
+                <option value="Full Retainer">Full Creative Direction</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="clientMessage">Project Brief</label>
+              <textarea id="clientMessage" name="message" rows="3" placeholder="Tell me about your brand, timeline, and vision..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full magnetic" data-cursor="SEND">
+              <span>Send Project Inquiry</span>
+              <span>↗</span>
+            </button>
+            <p class="form-feedback" id="formFeedback" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="logo-dot"></span>
+        <span>YourDesigns®</span>
+      </div>
+      <p class="footer-copy">© <span id="currentYear">2026</span> YourDesigns Studio. Crafted for Vercel.</p>
+      <a href="#hero" class="back-top magnetic">Back to Top ↑</a>
+    </div>
+  </footer>
+
+  <!-- PROJECT CASE STUDY MODAL -->
+  <div class="modal-backdrop" id="projectModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-card">
+      <button class="modal-close magnetic" id="modalClose" aria-label="Close project details">✕</button>
+      <div class="modal-grid">
+        <div class="modal-image-wrap image-slot ratio-4-3" id="modalImageWrap">
+          <img id="modalImg" src="" alt="" />
+          <div class="slot-placeholder">
+            <span class="slot-badge" id="modalSlotBadge">PROJECT PREVIEW</span>
+            <span class="slot-icon">◈</span>
+            <code class="slot-path" id="modalSlotPath">images/project-01.jpg</code>
+            <span class="slot-hint">Add image to images/ folder to preview</span>
+          </div>
+        </div>
+        <div class="modal-body">
+          <div class="modal-meta">
+            <span id="modalCat" class="mono-tag">BRANDING</span>
+            <span id="modalYear" class="mono-tag">2026</span>
+          </div>
+          <h3 id="modalTitle">Project Title</h3>
+          <p id="modalDesc" class="modal-desc"></p>
+          <div class="modal-specs">
+            <div>
+              <span class="spec-label">CLIENT</span>
+              <span class="spec-val" id="modalClient">Client Name</span>
+            </div>
+            <div>
+              <span class="spec-label">DELIVERABLES</span>
+              <span class="spec-val" id="modalDeliverables">Identity, Print</span>
+            </div>
+            <div>
+              <span class="spec-label">TOOLS</span>
+              <span class="spec-val" id="modalTools">Illustrator, Photoshop</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
